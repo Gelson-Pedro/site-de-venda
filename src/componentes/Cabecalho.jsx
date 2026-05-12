@@ -1,8 +1,6 @@
 function Cabecalho(){
     
     return(
-
- 
     <div className="site-header">
       <div className="header-inner">
         <div className="header-brand">

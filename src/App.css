@@ -224,3 +224,24 @@ a {
     padding: 36px 32px;
   }
 }
+.produtos{
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid white;
+  border-radius: 5px;
+}
+img{
+width: 250px;
+height: 300px
+}
+.design_item{
+
+}
+.ropade{
+text-align: center;
+padding: 10px;
+width: 100%;
+background-color: #ffffff;
+color: black;
+margin: auto;
+}
